@@ -6,4 +6,4 @@
 
 # 编辑权限
 
-请向 wxfbeing 提交 GitHub 账号。
+请向 @wxfbeing 提交 GitHub 账号。
